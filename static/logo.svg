@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Snare logo">
+  <circle cx="32" cy="32" r="28" fill="#0b0f14" stroke="#ffb020" stroke-width="3.5"/>
+  <path d="M32 12v22a9 9 0 1 1-9-9" fill="none" stroke="#ffb020" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M32 12l-6 7M32 12l6 7" fill="none" stroke="#ff5c5c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="12" r="3" fill="#ff5c5c"/>
+</svg>
